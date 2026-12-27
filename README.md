@@ -1,81 +1,63 @@
-## Hey 👋, I'm Mac!
+# MacAnderson Uche
 
-I’m a **Senior Full-Stack & AI Engineer** with expertise in building scalable applications and AI-driven systems.  
+**Senior Full-Stack & AI Engineer** based in the UK.
 
-### 🔹 What I Do
-- Build **full-stack platforms** with **React, TypeScript, Node.js, PostgreSQL, and AWS**  
-- Design **Python pipelines & APIs** (FastAPI, Docker) for data processing and ML workflows  
-- Develop **Agentic AI solutions** with **LangChain, OpenAI, and Retrieval-Augmented Generation (RAG)**  
-- Apply **machine learning & forecasting** using ** scikit-learn, AWS SageMaker**  
-- Integrate **CI/CD, monitoring, and automation** with GitHub/GitLab, Datadog, and Renovate  
+I design and ship full-stack platforms and AI-driven systems — from React/TypeScript frontends and Node.js APIs to Python services, AWS serverless infrastructure, and agentic workflows with LangChain, OpenAI, and RAG.
 
-### 🔹 Skills & Tools
-- **Languages**: TypeScript, JavaScript (ES6+), Python, SQL  
-- **Frameworks**: React, Node.js, Express, FastAPI  
-- **Databases**: PostgreSQL + PGVector, DynamoDB, NoSQL  
-- **AI/ML**: LangChain, OpenAI API, scikit-learn, RAG  
-- **MLOps/Infra**: Docker, AWS SageMaker, AWS (Cognito, API Gateway, Lambda, S3, CloudFormation, Step Functions)  
-- **Other**: GitHub/GitLab CI/CD, Datadog, Renovate, Cursor, Claude, Copilot  
+---
 
-### 🔹 Certifications
-- AWS Cloud Practitioner  
+## Focus
+
+- Full-stack product work with **React**, **TypeScript**, **Node.js**, **PostgreSQL**, and **AWS**
+- Python APIs and pipelines with **FastAPI**, **Docker**, and ML tooling
+- Agentic AI solutions with **LangChain**, **OpenAI**, and **retrieval-augmented generation**
+- Machine learning and forecasting with **scikit-learn** and **AWS SageMaker**
+- Delivery automation with **CI/CD**, **Datadog**, and dependency automation (**Renovate**)
+
+---
+
+## Skills
+
+| Area | Tools |
+| --- | --- |
+| Languages | TypeScript, JavaScript (ES6+), Python, SQL |
+| Frontend & APIs | React, Node.js, Express, FastAPI, Next.js |
+| Data | PostgreSQL (+ PGVector), DynamoDB, NoSQL |
+| AI / ML | LangChain, OpenAI API, scikit-learn, RAG |
+| Cloud & MLOps | Docker, AWS Cognito, API Gateway, Lambda, S3, CloudFormation, Step Functions, SageMaker, CDK, SAM |
+| Delivery | GitHub/GitLab CI/CD, Datadog, Renovate, Cursor, Claude, Copilot |
+
+---
+
+## Selected projects
+
+Public work that reflects how I build — TypeScript-first, cloud-aware, and production-minded.
+
+| Project | What it is |
+| --- | --- |
+| [Projects Init CLI](https://github.com/MacAndersonUche/Projects-Init-CLI) | Published npm CLI that scaffolds monorepos across Next.js/React, Express/NestJS/FastAPI, AWS CDK/SAM, and SQL/NoSQL storage options, with CI publishing. |
+| [City Electric](https://github.com/MacAndersonUche/CityElectric) | Serverless location API on AWS CDK — API Gateway, Lambda, DynamoDB, and Nominatim geocoding with paginated list endpoints. |
+| [Greenhouse Auto-Apply](https://github.com/MacAndersonUche/autoApplyGreenhouse) | TypeScript monorepo with CDK (API Gateway + Lambda), Vite frontend, and Playwright automation for Greenhouse applications. |
+| [Large Upload](https://github.com/MacAndersonUche/upload) | Next.js App Router take-home for chunked CSV upload and preview, with Vitest coverage. [Live demo](https://decibel-upload.netlify.app/upload). |
+| [Gator TS](https://github.com/MacAndersonUche/Gator-TS) | TypeScript RSS aggregator CLI backed by PostgreSQL and Drizzle ORM (feeds, follows, and browsing). |
+| [Real-Time Feedback (SAM)](https://github.com/MacAndersonUche/Real-Time-Feedback-Collection---SAM) | Serverless TypeScript feedback collection app deployed with AWS SAM (Lambda + API Gateway). |
+
+More repositories: [github.com/MacAndersonUche?tab=repositories](https://github.com/MacAndersonUche?tab=repositories)
+
+---
+
+## Certifications
+
+- AWS Cloud Practitioner
 - AWS Developer Associate
 - AWS Solutions Architect Associate
 
 ---
 
-💡 Passionate about **AI-powered engineering**, I combine strong **full-stack experience** with deep **AI/ML tooling** to design systems that are secure, scalable, and intelligent.  
+## Contact
 
-🚀 Always excited to collaborate on projects at the intersection of **cloud, AI, and software engineering**. Let’s build something great together!
+- **GitHub** — [MacAndersonUche](https://github.com/MacAndersonUche)
+- **Writing** — [dev.to/macandersonuche](https://dev.to/macandersonuche)
+- **Resume** — [macandersonucheresume.netlify.app](https://macandersonucheresume.netlify.app/)
 
-<br/>
-<br/>
-
-<img align="right" alt="GIF" src="https://raw.githubusercontent.com/rahul-jha98/rahul-jha98/main/techstack.gif" width="360px"/>
-  
-### 🧐 More About Me:
-
-![](https://github.com/MacAndersonUche/github-stats/blob/master/generated/overview.svg)
- 
-- 👨🏻‍💻 &nbsp; Most of my projects are available on [Github]https://github.com/MacAndersonUche?tab=repositories)
-- 🎨 &nbsp; Using [this svg](https://storyset.com/illustration/javascript-frameworks/amico) and Figma I made 👉
-- 💬 &nbsp; Ask me about anything tech related, and I am happy to help, see my [blogs](https://dev.to/dashboard)
-- 📫 &nbsp; Feel free to ping me on [LinkedIn]
-- 📝 &nbsp; Checkout my [resume](https://macandersonucheresume.netlify.app/)
-
-
-<br>
-
-![](https://komarev.com/ghpvc/?username=MacAndersonUche&color=green&style=for-the-badge)
-
-<!-- ### 🔨 Languages and Tools:
-<a href="https://pytorch.org/" target="_blank"> <img align="left" src="https://raw.githubusercontent.com/rahul-jha98/github_readme_icons/main/language_and_tools/square/pytorch/pytorch.svg" alt="pytorch" height="42px"/> </a> 
-<a href="https://www.tensorflow.org" target="_blank"> <img align="left" src="https://raw.githubusercontent.com/rahul-jha98/github_readme_icons/main/language_and_tools/square/tensorflow/tensorflow.svg" alt="tensorflow" height="42px"/> </a> 
-<a href="https://www.python.org" target="_blank"><img align="left" alt="Python" height ="42px" src="https://raw.githubusercontent.com/rahul-jha98/github_readme_icons/main/language_and_tools/square/python/python.svg"></a>
-<a href="https://developer.android.com" target="_blank"> <img align="left" alt="Android" height ="42px" src="https://raw.githubusercontent.com/rahul-jha98/github_readme_icons/main/language_and_tools/square/android/android.svg"> </a>
-<a href="https://kotlinlang.org" target="_blank"><img align="left" alt="Kotlin" height ="42px" src="https://raw.githubusercontent.com/rahul-jha98/github_readme_icons/main/language_and_tools/square/kotlin/kotlin.svg"></a>
-<a href="https://www.java.com" target="_blank"><img align="left" alt="Java" height ="42px" src="https://raw.githubusercontent.com/rahul-jha98/github_readme_icons/main/language_and_tools/square/java/java.svg"></a>
-<a href="https://firebase.google.com/" target="_blank"> <img align="left" src="https://raw.githubusercontent.com/rahul-jha98/github_readme_icons/main/language_and_tools/square/firebase/firebase.svg" alt="firebase" height ="42px"/> </a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"> <img align="left" alt="JavaScript" height ="42px"  src="https://raw.githubusercontent.com/rahul-jha98/github_readme_icons/main/language_and_tools/square/javascript/javascript.svg"> </a>
-<a href="https://www.typescriptlang.org/" target="_blank"><img align="left" alt="Typescirpt" height ="42px" src="https://raw.githubusercontent.com/rahul-jha98/github_readme_icons/main/language_and_tools/square/typescript/typescript.svg"></a>
-<a href="https://reactjs.org/" target="_blank"> <img align="left" alt="React" height ="42px" src="https://raw.githubusercontent.com/rahul-jha98/github_readme_icons/main/language_and_tools/square/react/react.svg"></a>
-<a href="https://nodejs.org" target="_blank"><img align="left" alt="Node.js" height ="42px" src="https://raw.githubusercontent.com/rahul-jha98/github_readme_icons/main/language_and_tools/square/node/node.svg"></a>
-<a href="https://git-scm.com/" target="_blank"> <img src="https://raw.githubusercontent.com/rahul-jha98/github_readme_icons/main/language_and_tools/square/git-scm/git-scm.svg" align="left" alt="git" height='42px'/> </a>
-<a href="https://www.figma.com/" target="_blank"> <img src="https://raw.githubusercontent.com/rahul-jha98/github_readme_icons/main/language_and_tools/square/figma/figma.svg" alt="figma" height='42px'/> </a> -->
-
-<br>
-
-# 💻 Tech Stack:
- ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
- ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)  ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/python-yellow?style=for-the-badge&logo=python&logoColor=5849BE) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-
-
-
-### 📊 Github Stats
-<a href="#"><img src="https://raw.githubusercontent.com/MacAndersonUche/statisticRepo/724e5a3d2c8b74410c051ce54dec11bb5bbd2365/generated/overview.svg"/></a>
-<a href="#"><img src ="https://raw.githubusercontent.com/MacAndersonUche/statisticRepo/724e5a3d2c8b74410c051ce54dec11bb5bbd2365/generated/languages.svg"/></a>
-<br>
-
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+Open to collaboration on cloud, AI, and full-stack product work. Feel free to open an issue on a repo or reach out via GitHub.
